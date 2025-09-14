@@ -1,0 +1,60 @@
+{
+  "name": "react-typescript-starter",
+  "private": true,
+  "version": "1.1.0",
+  "description": "A modern React TypeScript starter template with comprehensive theme system, Redux Toolkit, and Styled Components",
+  "keywords": [
+    "react",
+    "typescript",
+    "redux-toolkit",
+    "styled-components",
+    "vite",
+    "starter-template",
+    "theme-system",
+    "design-tokens",
+    "dark-mode",
+    "component-library"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/react-typescript-starter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/react-typescript-starter/issues"
+  },
+  "homepage": "https://github.com/yourusername/react-typescript-starter#readme",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.9.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.9.1",
+    "redux": "^5.0.1",
+    "styled-components": "^6.1.19"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@types/react-redux": "^7.1.34",
+    "@types/react-router-dom": "^5.3.3",
+    "@types/styled-components": "^5.1.34",
+    "@vitejs/plugin-react-swc": "^4.0.0",
+    "eslint": "^9.35.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.4.0",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.43.0",
+    "vite": "^7.1.2"
+  }
+}
